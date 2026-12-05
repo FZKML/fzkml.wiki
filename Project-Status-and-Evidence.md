@@ -32,13 +32,13 @@ Integers encode real values at scale 16. Thus an encoded weight of 8 means a rea
 The encoded formulas are:
 
 $$
-p_i=\operatorname{RNE}(w x_i/16),\qquad
-g_i=\operatorname{RNE}((p_i-y_i)x_i/16),
+p_i=\mathrm{RNE}(w x_i/16),\qquad
+g_i=\mathrm{RNE}((p_i-y_i)x_i/16),
 $$
 
 $$
-u_i=w-\operatorname{RNE}(g_i/4),\qquad
-w'=\operatorname{RNE}\left(\frac{\sum_i c_i u_i}{\sum_i c_i}\right).
+u_i=w-\mathrm{RNE}(g_i/4),\qquad
+w'=\mathrm{RNE}\left(\frac{\sum_i c_i u_i}{\sum_i c_i}\right).
 $$
 
 For `w = 8`, inputs `x = [16, -8, 24]`, labels `y = [16, -16, 8]`, and declared aggregation weights `c = [1, 2, 1]`:
