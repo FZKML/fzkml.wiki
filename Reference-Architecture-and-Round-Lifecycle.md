@@ -83,7 +83,7 @@ Freeze the accepted set according to the selected protocol, complete aggregation
 
 ## 5. Bind the proof to the contribution actually aggregated
 
-Let a participant's encoded update be $u_i$, and let $C_i=\operatorname{Com}(u_i;r_i)$ be a hiding, binding commitment using private randomness $r_i$. A possible public statement binds the manifest digest, parent-model digest, round and attempt identifiers, participant authorization context, and $C_i$. The witness depends on the claim: a bound check needs the update and commitment opening; a training claim may additionally require data and execution information.
+Let a participant's encoded update be $u_i$, and let $C_i=\mathrm{Com}(u_i;r_i)$ be a hiding, binding commitment using private randomness $r_i$. A possible public statement binds the manifest digest, parent-model digest, round and attempt identifiers, participant authorization context, and $C_i$. The witness depends on the claim: a bound check needs the update and commitment opening; a training claim may additionally require data and execution information.
 
 This notation describes required relationships, not a secure protocol by itself. If a participant proves a bound on $u_i$ but submits a masked or encrypted version of a different vector $v_i$, the proof protects nothing about the eventual aggregate. The selected construction must link the committed vector, validated predicate, and secure-aggregation input.
 
