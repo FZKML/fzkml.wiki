@@ -30,6 +30,28 @@ This wiki develops those connections from first principles through numerical imp
 - **Reviewing a security claim:** Privacy → Zero-Knowledge Proofs → Numerical Semantics → Project Status.
 - **Planning research:** Project Status → Applications → Benchmarking, then the relevant primary papers.
 
+## Advanced chapters
+
+These chapters examine how privacy, verification, learning, and operational decisions interact. They extend the foundations with worked examples, primary-source references, and proposed acceptance experiments.
+
+| Chapter | What it explains |
+| --- | --- |
+| [Secure Aggregation and Input Validation](Secure-Aggregation-and-Input-Validation) | Mask cancellation, dropout recovery, cohort agreement, collusion thresholds, and binding a validity proof to the exact protected contribution. |
+| [Differential Privacy Accounting and Release Policy](Differential-Privacy-Accounting-and-Release-Policy) | Protected units, sensitivity, weighting, sampling, composition, finite-precision noise, retries, and the complete release history. |
+| [Poisoning Resistance and Robust Learning](Poisoning-Resistance-and-Robust-Learning) | Byzantine behavior, non-IID data, robust aggregation assumptions, backdoors, Sybil identities, and the limits of bounded updates. |
+| [Data Provenance and Participant Eligibility](Data-Provenance-and-Participant-Eligibility) | Dataset lineage, authentic source assertions, commitments, credentials, uniqueness, software provenance, and correction policies. |
+| [Proof System Selection and Circuit Design](Proof-System-Selection-and-Circuit-Design) | Backend tradeoffs, setup and key management, security parameters, custom circuits, zkVMs, lookups, and malicious witnesses. |
+| [Recursive Proofs and Verifiable Training History](Recursive-Proofs-and-Verifiable-Training-History) | Folding, IVC, proof aggregation, optimizer continuity, complete schedules, forks, release authorization, and artifact availability. |
+| [Scalability and Distributed Proving](Scalability-and-Distributed-Proving) | Independent and distributed proof jobs, collaborative private proving, critical paths, memory, scheduling, and scale experiments. |
+| [Federated Generative Models and Adapter Training](Federated-Generative-Models-and-Adapter-Training) | LoRA aggregation algebra, exact stacking, shared factors, clipping, confidentiality, retrieval, distillation, and a staged research program. |
+
+### Advanced reading paths
+
+- **Designing private contributions:** Privacy and Threat Model → Secure Aggregation → Privacy Accounting → Poisoning Resistance.
+- **Reviewing end-to-end evidence:** Data Provenance → Proof System Selection → Recursive Training History → Project Status.
+- **Studying generative models:** Federated Foundations → Generative Models and Adapters → Privacy Accounting → Scalability.
+- **Planning performance experiments:** Numerical Semantics → Proof System Selection → Scalability → Benchmarking.
+
 ## Four questions that organize the subject
 
 Consider three organizations that want to improve a prediction model without placing all their records in one location. Each institution starts from an agreed model and computes a local update. Four distinct questions arise:
