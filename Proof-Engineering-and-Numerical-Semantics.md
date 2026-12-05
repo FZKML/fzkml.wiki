@@ -15,7 +15,7 @@ For FZKML, the first deliverable of proof engineering should be a **versioned nu
 An illustrative symmetric quantizer with scale $S>0$ is:
 
 $$
-q=\operatorname{round}(Sx),\qquad \hat{x}=q/S.
+q=\mathrm{round}(Sx),\qquad \hat{x}=q/S.
 $$
 
 When rounding is to the nearest integer and no clipping occurs, this construction gives $|x-\hat{x}|\leq 1/(2S)$. This is an elementary per-value bound; it is not a guarantee on the final network's prediction or loss. Increasing $S$ improves local resolution but increases the magnitude of integer intermediates.
