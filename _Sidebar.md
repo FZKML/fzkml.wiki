@@ -14,9 +14,23 @@
 - [Numerical semantics](Proof-Engineering-and-Numerical-Semantics)
 - [Benchmarking](Benchmarking-and-Reproducible-Evaluation)
 
+### Privacy and participation
+
+- [Secure aggregation](Secure-Aggregation-and-Input-Validation)
+- [Privacy accounting](Differential-Privacy-Accounting-and-Release-Policy)
+- [Poisoning resistance](Poisoning-Resistance-and-Robust-Learning)
+- [Data provenance and eligibility](Data-Provenance-and-Participant-Eligibility)
+
+### Advanced proofs and scale
+
+- [Proof systems and circuit design](Proof-System-Selection-and-Circuit-Design)
+- [Verifiable training history](Recursive-Proofs-and-Verifiable-Training-History)
+- [Distributed proving](Scalability-and-Distributed-Proving)
+
 ### Research and reference
 
 - [Applications](Applications-and-Research-Directions)
+- [Generative models and adapters](Federated-Generative-Models-and-Adapter-Training)
 - [Project status and evidence](Project-Status-and-Evidence)
 - [Research reading guide](Research-Reading-Guide)
 - [Glossary and FAQ](Glossary-and-FAQ)
