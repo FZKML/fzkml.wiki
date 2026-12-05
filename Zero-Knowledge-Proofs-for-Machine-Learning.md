@@ -16,7 +16,7 @@ $$
 R(x,w)=1.
 $$
 
-Here, $x$ contains the public inputs and $w$ is the private witness. A prover generates $\pi=\operatorname{Prove}(pk,x,w)$; a verifier evaluates $\operatorname{Verify}(vk,x,\pi)$. Depending on the construction, parameter generation produces proving and verification material. The verifier must already know which verification key is authorized for which statement. Accepting a key supplied freely by the prover would detach the proof from the intended policy. [2]
+Here, $x$ contains the public inputs and $w$ is the private witness. A prover generates $\pi=\mathrm{Prove}(pk,x,w)$; a verifier evaluates $\mathrm{Verify}(vk,x,\pi)$. Depending on the construction, parameter generation produces proving and verification material. The verifier must already know which verification key is authorized for which statement. Accepting a key supplied freely by the prover would detach the proof from the intended policy. [2]
 
 Three properties answer different questions:
 
@@ -40,11 +40,11 @@ The witness could contain local records $D$, model parameters $\theta_t$, update
 
 $$
 \begin{aligned}
-C_D&=\operatorname{Com}(D;r_D),\\
-H(\operatorname{Encode}(\theta_t))&=h_{\mathrm{model}},\\
-u&=\operatorname{Train}_{\mathrm{policy}}(\theta_t,D),\\
-C_U&=\operatorname{Com}(u;r_U),\\
-\operatorname{Bounded}(u,\mathrm{policy})&=1.
+C_D&=\mathrm{Com}(D;r_D),\\
+H(\mathrm{Encode}(\theta_t))&=h_{\mathrm{model}},\\
+u&=\mathrm{Train}_{\mathrm{policy}}(\theta_t,D),\\
+C_U&=\mathrm{Com}(u;r_U),\\
+\mathrm{Bounded}(u,\mathrm{policy})&=1.
 \end{aligned}
 $$
 
