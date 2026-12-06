@@ -52,6 +52,28 @@ These chapters examine how privacy, verification, learning, and operational deci
 - **Studying generative models:** Federated Foundations → Generative Models and Adapters → Privacy Accounting → Scalability.
 - **Planning performance experiments:** Numerical Semantics → Proof System Selection → Scalability → Benchmarking.
 
+## Learning, deployment, and lifecycle
+
+This group follows a federation beyond a single shared training loop: joining feature partitions, adapting to different clients, accepting delayed work, serving predictions, evaluating leakage, and managing model changes.
+
+| Chapter | What it explains |
+| --- | --- |
+| [Vertical Federated Learning and Private Entity Alignment](Vertical-Federated-Learning-and-Private-Entity-Alignment) | Feature partitions, private set intersection, label leakage, split learning, alignment errors, missingness, and protected joint computations. |
+| [Personalized Federated Learning and Client Heterogeneity](Personalized-Federated-Learning-and-Client-Heterogeneity) | Multi-task and clustered models, meta-learning, pFedMe, Ditto, local normalization, participant-level evaluation, and personalized proof semantics. |
+| [Asynchronous Federated Learning and State Consistency](Asynchronous-Federated-Learning-and-State-Consistency) | Stale updates, buffering, proof latency, completion bias, duplicate delivery, policy epochs, and authenticated model histories. |
+| [Verifiable Inference and Model Serving](Verifiable-Inference-and-Model-Serving) | Request-to-output binding, model and input visibility, exact inference, token generation, caches, decoding, batching, and acceptance latency. |
+| [Hybrid Privacy Architectures: MPC, FHE, and TEEs](Hybrid-Privacy-Architectures-MPC-FHE-and-TEEs) | Protected computation, encrypted inference, attestation, integrity, intercomponent bindings, and an illustrative ciphertext-evaluation proof. |
+| [Privacy Attacks and Leakage Evaluation](Privacy-Attacks-and-Leakage-Evaluation) | Gradient inversion, membership and property inference, memorization, active servers, base rates, empirical privacy audits, and reproducible reporting. |
+| [Federated Machine Unlearning and Data Withdrawal](Federated-Machine-Unlearning-and-Data-Withdrawal) | Retraining counterfactuals, exact and approximate removal, SISA, certified methods, historical dependencies, repeated requests, and retained artifacts. |
+| [Governance, Authorization, and Model Release](Governance-Authorization-and-Model-Release) | Decision roles, artifact-bound approvals, threshold authorization, release states, transparency logs, key rotation, incidents, and challenges. |
+
+### Lifecycle reading paths
+
+- **Choosing a learning arrangement:** Foundations → Vertical Learning → Personalization → Asynchronous Learning.
+- **Designing a prediction service:** Numerical Semantics → Verifiable Inference → Hybrid Privacy Architectures → Governance and Release.
+- **Evaluating disclosure and withdrawal:** Privacy and Threat Model → Privacy Accounting → Leakage Evaluation → Machine Unlearning.
+- **Operating a federation:** Architecture → Asynchronous State → Verifiable History → Governance and Release.
+
 ## Four questions that organize the subject
 
 Consider three organizations that want to improve a prediction model without placing all their records in one location. Each institution starts from an agreed model and computes a local update. Four distinct questions arise:
